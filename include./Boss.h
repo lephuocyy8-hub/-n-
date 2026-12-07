@@ -1,6 +1,5 @@
 #pragma once
 
-// Boss: du lieu private, chi doi mau qua chiuSatThuong().
 class Boss {
     int mau_, cong_;
 public:
